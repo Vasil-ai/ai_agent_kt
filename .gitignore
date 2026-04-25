@@ -1,0 +1,55 @@
+# ─── Kotlin / Gradle ────────────────────────────────────────────────────────
+.gradle/
+.kotlin/
+build/
+out/
+hs_err_pid*.log
+!gradle/wrapper/gradle-wrapper.jar
+*.class
+
+# ─── Spring Boot data ───────────────────────────────────────────────────────
+backend/data/
+data/
+
+# ─── Local config / secrets ────────────────────────────────────────────────
+application-local.yml
+application-local.properties
+*.env
+.env
+.env.local
+
+# ─── Node / React / Vite ────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# ─── IDEs ───────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── OS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ───────────────────────────────────────────────────────────────────
+*.log
+logs/
+spring.log
+
+# ─── LLM models (large binary files) ────────────────────────────────────────
+*.gguf
+*.bin
+*.ggml
+models/
